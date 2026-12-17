@@ -1,0 +1,1 @@
+={{ 'АНКЕТА\n' + JSON.stringify($json.questionnaire) + '\n\nБАЗА\n' + JSON.stringify($json.compact_database) }}
